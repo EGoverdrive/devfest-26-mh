@@ -1,0 +1,6 @@
+{
+  "name": "E-tungan",
+  "description": "Foto struknya, beres patungannya. Aplikasi patungan tagihan restoran dari foto struk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
